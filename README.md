@@ -18,7 +18,7 @@ This project is an open-source energy monitoring solution designed to track and 
 * Raspberry Pi Pico W: The microcontroller at the heart of the project, providing processing power and wireless connectivity.
 * Custom PCB: Designed in KiCad, this PCB interfaces with the CT sensors for power measurement of various terminals.
 * CT Sensors: Used to measure the current flowing through the electrical wires, providing the data needed for power calculation.
-* Software: The firmware is written in CircuitPython, running on the RPi Pico W.
+* Software: The firmware is written in CircuitPython, running on the RPi Pico W. See [Software/README.md](Software/README.md) for setup, configuration and metrics.
 
 | | Components | Count |
 |-|------------|-------|

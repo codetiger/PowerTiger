@@ -1,0 +1,7 @@
+# CircuitPython libraries for PowerTiger. Install onto the board with:
+#   circup install -r requirements.txt
+# Versions currently in lib/: adafruit_httpserver 4.5.8, adafruit_bus_device 5.2.9.
+# The PCA9546A switch is driven directly by code.py (no adafruit_tca9548a).
+adafruit_ads1x15
+adafruit_httpserver
+adafruit_bus_device

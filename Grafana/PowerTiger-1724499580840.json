@@ -80,7 +80,7 @@
           "disableTextWrap": false,
           "editorMode": "code",
           "exemplar": false,
-          "expr": "sum({room!=\"\"}) * 240.0 / 1000.0",
+          "expr": "sum(powertiger_power_watts{room!=\"\"})",
           "fullMetaSearch": false,
           "includeNullMetadata": true,
           "instant": true,
@@ -152,7 +152,7 @@
           "disableTextWrap": false,
           "editorMode": "code",
           "exemplar": false,
-          "expr": "sum({room!=\"\"}) / 1000.0",
+          "expr": "sum(powertiger_current_amps{room!=\"\"})",
           "fullMetaSearch": false,
           "includeNullMetadata": true,
           "instant": true,
@@ -236,7 +236,7 @@
           },
           "editorMode": "code",
           "exemplar": false,
-          "expr": "topk(6, sum by (room) ({room!=\"\"})) * 240.0 / 1000.0    ",
+          "expr": "topk(6, sum by (room) (powertiger_power_watts{room!=\"\"}))",
           "format": "time_series",
           "instant": true,
           "interval": "",
@@ -334,7 +334,7 @@
             "uid": "advpkin58g000e"
           },
           "editorMode": "code",
-          "expr": "{room!=\"\"} * 240.0 / 1000.0",
+          "expr": "powertiger_power_watts{room!=\"\"}",
           "instant": false,
           "interval": "",
           "legendFormat": "{{room}} - {{device}}",
@@ -431,7 +431,7 @@
             "uid": "advpkin58g000e"
           },
           "editorMode": "code",
-          "expr": "sum by (room) ({room!=\"\"}) * 240.0 / 1000.0",
+          "expr": "sum by (room) (powertiger_power_watts{room!=\"\"})",
           "instant": false,
           "interval": "",
           "legendFormat": "{{room}}",
@@ -483,7 +483,7 @@
               }
             ]
           },
-          "unit": "watt"
+          "unit": "watth"
         },
         "overrides": []
       },
@@ -526,7 +526,7 @@
           },
           "editorMode": "code",
           "exemplar": false,
-          "expr": "sum(avg_over_time({room!=\"\"}[1m])) * 240.0 / 1000.0",
+          "expr": "sum(increase(powertiger_energy_joules_total{room!=\"\"}[$__interval])) / 3600",
           "format": "time_series",
           "instant": false,
           "interval": "",
@@ -580,7 +580,7 @@
               }
             ]
           },
-          "unit": "watth"
+          "unit": "kwatth"
         },
         "overrides": []
       },
@@ -623,7 +623,7 @@
           },
           "editorMode": "code",
           "exemplar": false,
-          "expr": "sum(avg_over_time({room!=\"\"}[1m]))",
+          "expr": "sum(increase(powertiger_energy_joules_total{room!=\"\"}[$__interval])) / 3600000",
           "format": "time_series",
           "instant": false,
           "interval": "",
